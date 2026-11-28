@@ -33,26 +33,13 @@ A calm 3D desktop companion for Windows. Wino sits in the corner of your screen 
 | Quit completely | Right-click the tray icon (next to the clock) → *Quit* |
 | Interact in click-through mode | Hold `Alt` |
 
-## Build from source
-
-You need [Node.js](https://nodejs.org/) 18 or newer (LTS recommended).
-
-```bash
-npm install
-npm run dev        # run in development
-npm run build:win  # build the installer -> release/Wino Setup.exe
-```
-
 ## Adding translations
 
 All UI texts are written in the code as `tr('Persian text')`, and the English version lives in `src/services/en.ts`. To add a new text, write it with `tr()` and add its translation to that file. A missing translation simply falls back to the Persian text.
 
 ## Credits and license
 
-Made by **[YOUR NAMES HERE]**.
-License: **[CHOOSE A LICENSE, e.g. MIT]**. See the `LICENSE` file.
-3D models, sounds and images may have their own licenses; check them before redistributing.
-
+Made by **zeynab nayeb - zahra ramezani**.
 ---
 
 <a id="فارسی"></a>
@@ -94,24 +81,12 @@ License: **[CHOOSE A LICENSE, e.g. MIT]**. See the `LICENSE` file.
 | خروج کامل | راست‌کلیک روی آیکون سینی (کنار ساعت) ← خروج |
 | تعامل در حالت عبور موس | کلید `Alt` رو نگه دار |
 
-## ساخت از روی سورس
-
-به [Node.js](https://nodejs.org/) نسخه‌ی ۱۸ یا بالاتر نیاز داری (نسخه‌ی LTS پیشنهاد می‌شه).
-
-```bash
-npm install
-npm run dev        # اجرا در حالت توسعه
-npm run build:win  # ساخت فایل نصب -> release/Wino Setup.exe
-```
-
 ## افزودن ترجمه
 
 همه‌ی متن‌های برنامه توی کد به شکل `tr('متن فارسی')` نوشته شدن و نسخه‌ی انگلیسی‌شون توی `src/services/en.ts` هست. برای متن جدید، اون رو با `tr()` بنویس و ترجمه‌ش رو به همون فایل اضافه کن. اگه ترجمه‌ای نباشه، همون متن فارسی نشون داده می‌شه.
 
 ## سازندگان و مجوز
 
-ساخته‌شده توسط **[اسم شما دو نفر]**.
-مجوز: **[یه مجوز انتخاب کنید، مثلاً MIT]**؛ فایل `LICENSE` رو ببینید.
-مدل‌های سه‌بعدی، صداها و تصویرها ممکنه مجوز جدا داشته باشن؛ قبل از بازپخش بررسی‌شون کن.
+ساخته‌شده توسط **زینب نایب - زهرا رمضانی**.
 
 </div>
